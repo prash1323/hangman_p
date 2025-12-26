@@ -1,6 +1,6 @@
-🎯 Hangman Game via Python
+🎯 **Hangman Game via Python**
 
-A classic **Hangman word guessing game** built using **Python**, where the player guesses letters to reveal a hidden word before running out of lives.
+A classic **Hangman Word Guessing Game** built using **Python**, where the player guesses letters to reveal a hidden word before running out of lives.
 
 📌 Description
 
